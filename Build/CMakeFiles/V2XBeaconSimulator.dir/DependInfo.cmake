@@ -8,6 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "D:/V2XBeaconSimulator/src/ConfigParser.cpp" "CMakeFiles/V2XBeaconSimulator.dir/src/ConfigParser.cpp.obj" "gcc" "CMakeFiles/V2XBeaconSimulator.dir/src/ConfigParser.cpp.obj.d"
   "D:/V2XBeaconSimulator/src/main.cpp" "CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj" "gcc" "CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj.d"
   )
 

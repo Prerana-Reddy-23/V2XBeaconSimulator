@@ -128,6 +128,30 @@ V2XBeaconSimulator/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\V2XBeaconSimulator.dir\build.make CMakeFiles/V2XBeaconSimulator.dir/build
 .PHONY : V2XBeaconSimulator/fast
 
+src/ConfigParser.obj: src/ConfigParser.cpp.obj
+.PHONY : src/ConfigParser.obj
+
+# target to build an object file
+src/ConfigParser.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\V2XBeaconSimulator.dir\build.make CMakeFiles/V2XBeaconSimulator.dir/src/ConfigParser.cpp.obj
+.PHONY : src/ConfigParser.cpp.obj
+
+src/ConfigParser.i: src/ConfigParser.cpp.i
+.PHONY : src/ConfigParser.i
+
+# target to preprocess a source file
+src/ConfigParser.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\V2XBeaconSimulator.dir\build.make CMakeFiles/V2XBeaconSimulator.dir/src/ConfigParser.cpp.i
+.PHONY : src/ConfigParser.cpp.i
+
+src/ConfigParser.s: src/ConfigParser.cpp.s
+.PHONY : src/ConfigParser.s
+
+# target to generate assembly for a file
+src/ConfigParser.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\V2XBeaconSimulator.dir\build.make CMakeFiles/V2XBeaconSimulator.dir/src/ConfigParser.cpp.s
+.PHONY : src/ConfigParser.cpp.s
+
 src/main.obj: src/main.cpp.obj
 .PHONY : src/main.obj
 
@@ -161,6 +185,9 @@ help:
 	@echo ... edit_cache
 	@echo ... rebuild_cache
 	@echo ... V2XBeaconSimulator
+	@echo ... src/ConfigParser.obj
+	@echo ... src/ConfigParser.i
+	@echo ... src/ConfigParser.s
 	@echo ... src/main.obj
 	@echo ... src/main.i
 	@echo ... src/main.s
