@@ -116,11 +116,26 @@ CMakeFiles/V2XBeaconSimulator.dir/src/TLVEncoder.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/V2XBeaconSimulator.dir/src/TLVEncoder.cpp.s"
 	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\V2XBeaconSimulator\src\TLVEncoder.cpp -o CMakeFiles\V2XBeaconSimulator.dir\src\TLVEncoder.cpp.s
 
+CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.obj: CMakeFiles/V2XBeaconSimulator.dir/flags.make
+CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.obj: CMakeFiles/V2XBeaconSimulator.dir/includes_CXX.rsp
+CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.obj: D:/V2XBeaconSimulator/src/UDPSender.cpp
+CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.obj: CMakeFiles/V2XBeaconSimulator.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\V2XBeaconSimulator\Build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.obj"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.obj -MF CMakeFiles\V2XBeaconSimulator.dir\src\UDPSender.cpp.obj.d -o CMakeFiles\V2XBeaconSimulator.dir\src\UDPSender.cpp.obj -c D:\V2XBeaconSimulator\src\UDPSender.cpp
+
+CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.i"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\V2XBeaconSimulator\src\UDPSender.cpp > CMakeFiles\V2XBeaconSimulator.dir\src\UDPSender.cpp.i
+
+CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.s"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\V2XBeaconSimulator\src\UDPSender.cpp -o CMakeFiles\V2XBeaconSimulator.dir\src\UDPSender.cpp.s
+
 CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj: CMakeFiles/V2XBeaconSimulator.dir/flags.make
 CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj: CMakeFiles/V2XBeaconSimulator.dir/includes_CXX.rsp
 CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj: D:/V2XBeaconSimulator/src/main.cpp
 CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj: CMakeFiles/V2XBeaconSimulator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\V2XBeaconSimulator\Build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\V2XBeaconSimulator\Build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj"
 	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj -MF CMakeFiles\V2XBeaconSimulator.dir\src\main.cpp.obj.d -o CMakeFiles\V2XBeaconSimulator.dir\src\main.cpp.obj -c D:\V2XBeaconSimulator\src\main.cpp
 
 CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.i: cmake_force
@@ -136,6 +151,7 @@ V2XBeaconSimulator_OBJECTS = \
 "CMakeFiles/V2XBeaconSimulator.dir/src/BeaconPayload.cpp.obj" \
 "CMakeFiles/V2XBeaconSimulator.dir/src/ConfigParser.cpp.obj" \
 "CMakeFiles/V2XBeaconSimulator.dir/src/TLVEncoder.cpp.obj" \
+"CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.obj" \
 "CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj"
 
 # External object files for target V2XBeaconSimulator
@@ -144,12 +160,13 @@ V2XBeaconSimulator_EXTERNAL_OBJECTS =
 V2XBeaconSimulator.exe: CMakeFiles/V2XBeaconSimulator.dir/src/BeaconPayload.cpp.obj
 V2XBeaconSimulator.exe: CMakeFiles/V2XBeaconSimulator.dir/src/ConfigParser.cpp.obj
 V2XBeaconSimulator.exe: CMakeFiles/V2XBeaconSimulator.dir/src/TLVEncoder.cpp.obj
+V2XBeaconSimulator.exe: CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.obj
 V2XBeaconSimulator.exe: CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj
 V2XBeaconSimulator.exe: CMakeFiles/V2XBeaconSimulator.dir/build.make
 V2XBeaconSimulator.exe: CMakeFiles/V2XBeaconSimulator.dir/linkLibs.rsp
 V2XBeaconSimulator.exe: CMakeFiles/V2XBeaconSimulator.dir/objects1.rsp
 V2XBeaconSimulator.exe: CMakeFiles/V2XBeaconSimulator.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\V2XBeaconSimulator\Build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable V2XBeaconSimulator.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\V2XBeaconSimulator\Build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking CXX executable V2XBeaconSimulator.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\V2XBeaconSimulator.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

@@ -200,6 +200,30 @@ src/TLVEncoder.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\V2XBeaconSimulator.dir\build.make CMakeFiles/V2XBeaconSimulator.dir/src/TLVEncoder.cpp.s
 .PHONY : src/TLVEncoder.cpp.s
 
+src/UDPSender.obj: src/UDPSender.cpp.obj
+.PHONY : src/UDPSender.obj
+
+# target to build an object file
+src/UDPSender.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\V2XBeaconSimulator.dir\build.make CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.obj
+.PHONY : src/UDPSender.cpp.obj
+
+src/UDPSender.i: src/UDPSender.cpp.i
+.PHONY : src/UDPSender.i
+
+# target to preprocess a source file
+src/UDPSender.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\V2XBeaconSimulator.dir\build.make CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.i
+.PHONY : src/UDPSender.cpp.i
+
+src/UDPSender.s: src/UDPSender.cpp.s
+.PHONY : src/UDPSender.s
+
+# target to generate assembly for a file
+src/UDPSender.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\V2XBeaconSimulator.dir\build.make CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.s
+.PHONY : src/UDPSender.cpp.s
+
 src/main.obj: src/main.cpp.obj
 .PHONY : src/main.obj
 
@@ -242,6 +266,9 @@ help:
 	@echo ... src/TLVEncoder.obj
 	@echo ... src/TLVEncoder.i
 	@echo ... src/TLVEncoder.s
+	@echo ... src/UDPSender.obj
+	@echo ... src/UDPSender.i
+	@echo ... src/UDPSender.s
 	@echo ... src/main.obj
 	@echo ... src/main.i
 	@echo ... src/main.s
