@@ -1,6 +1,10 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/V2XBeaconSimulator.dir/src/BeaconPayload.cpp.obj"
+  "CMakeFiles/V2XBeaconSimulator.dir/src/BeaconPayload.cpp.obj.d"
   "CMakeFiles/V2XBeaconSimulator.dir/src/ConfigParser.cpp.obj"
   "CMakeFiles/V2XBeaconSimulator.dir/src/ConfigParser.cpp.obj.d"
+  "CMakeFiles/V2XBeaconSimulator.dir/src/TLVEncoder.cpp.obj"
+  "CMakeFiles/V2XBeaconSimulator.dir/src/TLVEncoder.cpp.obj.d"
   "CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj"
   "CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj.d"
   "V2XBeaconSimulator.exe"

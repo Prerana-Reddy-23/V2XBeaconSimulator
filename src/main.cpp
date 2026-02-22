@@ -1,5 +1,6 @@
 #include <iostream>
 #include "ConfigParser.hpp"
+#include "BeaconPayload.hpp"
 
 int main() {
     ConfigParser config;
@@ -8,12 +9,17 @@ int main() {
         return 1;
     }
 
-    std::cout << "Latitude: " << config.getDouble("latitude") << std::endl;
-    std::cout << "Longitude: " << config.getDouble("longitude") << std::endl;
-    std::cout << "Speed: " << config.getDouble("speedKmh") << std::endl;
-    std::cout << "Multicast IP: " << config.getString("multicastIp") << std::endl;
-    std::cout << "Port: " << config.getInt("port") << std::endl;
-    std::cout << "Period: " << config.getInt("periodMs") << std::endl;
+    BeaconPayload payload(
+        config.getDouble("latitude"),
+        config.getDouble("longitude"),
+        config.getDouble("speedKmh")
+    );
+
+    payload.updateTimestamp();
+
+    auto encoded = payload.encode();
+
+    std::cout << "Encoded payload size: " << encoded.size() << " bytes" << std::endl;
 
     return 0;
 }

@@ -128,6 +128,30 @@ V2XBeaconSimulator/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\V2XBeaconSimulator.dir\build.make CMakeFiles/V2XBeaconSimulator.dir/build
 .PHONY : V2XBeaconSimulator/fast
 
+src/BeaconPayload.obj: src/BeaconPayload.cpp.obj
+.PHONY : src/BeaconPayload.obj
+
+# target to build an object file
+src/BeaconPayload.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\V2XBeaconSimulator.dir\build.make CMakeFiles/V2XBeaconSimulator.dir/src/BeaconPayload.cpp.obj
+.PHONY : src/BeaconPayload.cpp.obj
+
+src/BeaconPayload.i: src/BeaconPayload.cpp.i
+.PHONY : src/BeaconPayload.i
+
+# target to preprocess a source file
+src/BeaconPayload.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\V2XBeaconSimulator.dir\build.make CMakeFiles/V2XBeaconSimulator.dir/src/BeaconPayload.cpp.i
+.PHONY : src/BeaconPayload.cpp.i
+
+src/BeaconPayload.s: src/BeaconPayload.cpp.s
+.PHONY : src/BeaconPayload.s
+
+# target to generate assembly for a file
+src/BeaconPayload.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\V2XBeaconSimulator.dir\build.make CMakeFiles/V2XBeaconSimulator.dir/src/BeaconPayload.cpp.s
+.PHONY : src/BeaconPayload.cpp.s
+
 src/ConfigParser.obj: src/ConfigParser.cpp.obj
 .PHONY : src/ConfigParser.obj
 
@@ -151,6 +175,30 @@ src/ConfigParser.s: src/ConfigParser.cpp.s
 src/ConfigParser.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\V2XBeaconSimulator.dir\build.make CMakeFiles/V2XBeaconSimulator.dir/src/ConfigParser.cpp.s
 .PHONY : src/ConfigParser.cpp.s
+
+src/TLVEncoder.obj: src/TLVEncoder.cpp.obj
+.PHONY : src/TLVEncoder.obj
+
+# target to build an object file
+src/TLVEncoder.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\V2XBeaconSimulator.dir\build.make CMakeFiles/V2XBeaconSimulator.dir/src/TLVEncoder.cpp.obj
+.PHONY : src/TLVEncoder.cpp.obj
+
+src/TLVEncoder.i: src/TLVEncoder.cpp.i
+.PHONY : src/TLVEncoder.i
+
+# target to preprocess a source file
+src/TLVEncoder.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\V2XBeaconSimulator.dir\build.make CMakeFiles/V2XBeaconSimulator.dir/src/TLVEncoder.cpp.i
+.PHONY : src/TLVEncoder.cpp.i
+
+src/TLVEncoder.s: src/TLVEncoder.cpp.s
+.PHONY : src/TLVEncoder.s
+
+# target to generate assembly for a file
+src/TLVEncoder.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\V2XBeaconSimulator.dir\build.make CMakeFiles/V2XBeaconSimulator.dir/src/TLVEncoder.cpp.s
+.PHONY : src/TLVEncoder.cpp.s
 
 src/main.obj: src/main.cpp.obj
 .PHONY : src/main.obj
@@ -185,9 +233,15 @@ help:
 	@echo ... edit_cache
 	@echo ... rebuild_cache
 	@echo ... V2XBeaconSimulator
+	@echo ... src/BeaconPayload.obj
+	@echo ... src/BeaconPayload.i
+	@echo ... src/BeaconPayload.s
 	@echo ... src/ConfigParser.obj
 	@echo ... src/ConfigParser.i
 	@echo ... src/ConfigParser.s
+	@echo ... src/TLVEncoder.obj
+	@echo ... src/TLVEncoder.i
+	@echo ... src/TLVEncoder.s
 	@echo ... src/main.obj
 	@echo ... src/main.i
 	@echo ... src/main.s

@@ -143,4 +143,13 @@ CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj: \
  C:/msys64/ucrt64/include/c++/14.2.0/bits/node_handle.h \
  C:/msys64/ucrt64/include/c++/14.2.0/bits/stl_map.h \
  C:/msys64/ucrt64/include/c++/14.2.0/bits/stl_multimap.h \
- C:/msys64/ucrt64/include/c++/14.2.0/bits/erase_if.h
+ C:/msys64/ucrt64/include/c++/14.2.0/bits/erase_if.h \
+ D:/V2XBeaconSimulator/include/BeaconPayload.hpp \
+ C:/msys64/ucrt64/include/c++/14.2.0/vector \
+ C:/msys64/ucrt64/include/c++/14.2.0/bits/stl_uninitialized.h \
+ C:/msys64/ucrt64/include/c++/14.2.0/bits/stl_vector.h \
+ C:/msys64/ucrt64/include/c++/14.2.0/bits/stl_bvector.h \
+ C:/msys64/ucrt64/include/c++/14.2.0/bits/vector.tcc \
+ C:/msys64/ucrt64/include/c++/14.2.0/cstdint \
+ C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/14.2.0/include/stdint.h \
+ C:/msys64/ucrt64/include/stdint.h
