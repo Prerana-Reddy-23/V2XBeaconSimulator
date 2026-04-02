@@ -55,7 +55,7 @@ EQUALS = =
 CMAKE_SOURCE_DIR = D:\V2XBeaconSimulator
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = D:\V2XBeaconSimulator\Build
+CMAKE_BINARY_DIR = D:\V2XBEACONSIMULATOR\Build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/V2XBeaconSimulator.dir/depend.make
@@ -75,7 +75,7 @@ CMakeFiles/V2XBeaconSimulator.dir/src/BeaconPayload.cpp.obj: CMakeFiles/V2XBeaco
 CMakeFiles/V2XBeaconSimulator.dir/src/BeaconPayload.cpp.obj: CMakeFiles/V2XBeaconSimulator.dir/includes_CXX.rsp
 CMakeFiles/V2XBeaconSimulator.dir/src/BeaconPayload.cpp.obj: D:/V2XBeaconSimulator/src/BeaconPayload.cpp
 CMakeFiles/V2XBeaconSimulator.dir/src/BeaconPayload.cpp.obj: CMakeFiles/V2XBeaconSimulator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\V2XBeaconSimulator\Build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/V2XBeaconSimulator.dir/src/BeaconPayload.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\V2XBEACONSIMULATOR\Build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/V2XBeaconSimulator.dir/src/BeaconPayload.cpp.obj"
 	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/V2XBeaconSimulator.dir/src/BeaconPayload.cpp.obj -MF CMakeFiles\V2XBeaconSimulator.dir\src\BeaconPayload.cpp.obj.d -o CMakeFiles\V2XBeaconSimulator.dir\src\BeaconPayload.cpp.obj -c D:\V2XBeaconSimulator\src\BeaconPayload.cpp
 
 CMakeFiles/V2XBeaconSimulator.dir/src/BeaconPayload.cpp.i: cmake_force
@@ -90,7 +90,7 @@ CMakeFiles/V2XBeaconSimulator.dir/src/ConfigParser.cpp.obj: CMakeFiles/V2XBeacon
 CMakeFiles/V2XBeaconSimulator.dir/src/ConfigParser.cpp.obj: CMakeFiles/V2XBeaconSimulator.dir/includes_CXX.rsp
 CMakeFiles/V2XBeaconSimulator.dir/src/ConfigParser.cpp.obj: D:/V2XBeaconSimulator/src/ConfigParser.cpp
 CMakeFiles/V2XBeaconSimulator.dir/src/ConfigParser.cpp.obj: CMakeFiles/V2XBeaconSimulator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\V2XBeaconSimulator\Build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/V2XBeaconSimulator.dir/src/ConfigParser.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\V2XBEACONSIMULATOR\Build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/V2XBeaconSimulator.dir/src/ConfigParser.cpp.obj"
 	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/V2XBeaconSimulator.dir/src/ConfigParser.cpp.obj -MF CMakeFiles\V2XBeaconSimulator.dir\src\ConfigParser.cpp.obj.d -o CMakeFiles\V2XBeaconSimulator.dir\src\ConfigParser.cpp.obj -c D:\V2XBeaconSimulator\src\ConfigParser.cpp
 
 CMakeFiles/V2XBeaconSimulator.dir/src/ConfigParser.cpp.i: cmake_force
@@ -101,11 +101,26 @@ CMakeFiles/V2XBeaconSimulator.dir/src/ConfigParser.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/V2XBeaconSimulator.dir/src/ConfigParser.cpp.s"
 	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\V2XBeaconSimulator\src\ConfigParser.cpp -o CMakeFiles\V2XBeaconSimulator.dir\src\ConfigParser.cpp.s
 
+CMakeFiles/V2XBeaconSimulator.dir/src/Logger.cpp.obj: CMakeFiles/V2XBeaconSimulator.dir/flags.make
+CMakeFiles/V2XBeaconSimulator.dir/src/Logger.cpp.obj: CMakeFiles/V2XBeaconSimulator.dir/includes_CXX.rsp
+CMakeFiles/V2XBeaconSimulator.dir/src/Logger.cpp.obj: D:/V2XBeaconSimulator/src/Logger.cpp
+CMakeFiles/V2XBeaconSimulator.dir/src/Logger.cpp.obj: CMakeFiles/V2XBeaconSimulator.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\V2XBEACONSIMULATOR\Build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/V2XBeaconSimulator.dir/src/Logger.cpp.obj"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/V2XBeaconSimulator.dir/src/Logger.cpp.obj -MF CMakeFiles\V2XBeaconSimulator.dir\src\Logger.cpp.obj.d -o CMakeFiles\V2XBeaconSimulator.dir\src\Logger.cpp.obj -c D:\V2XBeaconSimulator\src\Logger.cpp
+
+CMakeFiles/V2XBeaconSimulator.dir/src/Logger.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/V2XBeaconSimulator.dir/src/Logger.cpp.i"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\V2XBeaconSimulator\src\Logger.cpp > CMakeFiles\V2XBeaconSimulator.dir\src\Logger.cpp.i
+
+CMakeFiles/V2XBeaconSimulator.dir/src/Logger.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/V2XBeaconSimulator.dir/src/Logger.cpp.s"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\V2XBeaconSimulator\src\Logger.cpp -o CMakeFiles\V2XBeaconSimulator.dir\src\Logger.cpp.s
+
 CMakeFiles/V2XBeaconSimulator.dir/src/TLVEncoder.cpp.obj: CMakeFiles/V2XBeaconSimulator.dir/flags.make
 CMakeFiles/V2XBeaconSimulator.dir/src/TLVEncoder.cpp.obj: CMakeFiles/V2XBeaconSimulator.dir/includes_CXX.rsp
 CMakeFiles/V2XBeaconSimulator.dir/src/TLVEncoder.cpp.obj: D:/V2XBeaconSimulator/src/TLVEncoder.cpp
 CMakeFiles/V2XBeaconSimulator.dir/src/TLVEncoder.cpp.obj: CMakeFiles/V2XBeaconSimulator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\V2XBeaconSimulator\Build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/V2XBeaconSimulator.dir/src/TLVEncoder.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\V2XBEACONSIMULATOR\Build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/V2XBeaconSimulator.dir/src/TLVEncoder.cpp.obj"
 	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/V2XBeaconSimulator.dir/src/TLVEncoder.cpp.obj -MF CMakeFiles\V2XBeaconSimulator.dir\src\TLVEncoder.cpp.obj.d -o CMakeFiles\V2XBeaconSimulator.dir\src\TLVEncoder.cpp.obj -c D:\V2XBeaconSimulator\src\TLVEncoder.cpp
 
 CMakeFiles/V2XBeaconSimulator.dir/src/TLVEncoder.cpp.i: cmake_force
@@ -120,7 +135,7 @@ CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.obj: CMakeFiles/V2XBeaconSim
 CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.obj: CMakeFiles/V2XBeaconSimulator.dir/includes_CXX.rsp
 CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.obj: D:/V2XBeaconSimulator/src/UDPSender.cpp
 CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.obj: CMakeFiles/V2XBeaconSimulator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\V2XBeaconSimulator\Build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\V2XBEACONSIMULATOR\Build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.obj"
 	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.obj -MF CMakeFiles\V2XBeaconSimulator.dir\src\UDPSender.cpp.obj.d -o CMakeFiles\V2XBeaconSimulator.dir\src\UDPSender.cpp.obj -c D:\V2XBeaconSimulator\src\UDPSender.cpp
 
 CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.i: cmake_force
@@ -135,7 +150,7 @@ CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj: CMakeFiles/V2XBeaconSimulato
 CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj: CMakeFiles/V2XBeaconSimulator.dir/includes_CXX.rsp
 CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj: D:/V2XBeaconSimulator/src/main.cpp
 CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj: CMakeFiles/V2XBeaconSimulator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\V2XBeaconSimulator\Build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\V2XBEACONSIMULATOR\Build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj"
 	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj -MF CMakeFiles\V2XBeaconSimulator.dir\src\main.cpp.obj.d -o CMakeFiles\V2XBeaconSimulator.dir\src\main.cpp.obj -c D:\V2XBeaconSimulator\src\main.cpp
 
 CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.i: cmake_force
@@ -150,6 +165,7 @@ CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.s: cmake_force
 V2XBeaconSimulator_OBJECTS = \
 "CMakeFiles/V2XBeaconSimulator.dir/src/BeaconPayload.cpp.obj" \
 "CMakeFiles/V2XBeaconSimulator.dir/src/ConfigParser.cpp.obj" \
+"CMakeFiles/V2XBeaconSimulator.dir/src/Logger.cpp.obj" \
 "CMakeFiles/V2XBeaconSimulator.dir/src/TLVEncoder.cpp.obj" \
 "CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.obj" \
 "CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj"
@@ -159,6 +175,7 @@ V2XBeaconSimulator_EXTERNAL_OBJECTS =
 
 V2XBeaconSimulator.exe: CMakeFiles/V2XBeaconSimulator.dir/src/BeaconPayload.cpp.obj
 V2XBeaconSimulator.exe: CMakeFiles/V2XBeaconSimulator.dir/src/ConfigParser.cpp.obj
+V2XBeaconSimulator.exe: CMakeFiles/V2XBeaconSimulator.dir/src/Logger.cpp.obj
 V2XBeaconSimulator.exe: CMakeFiles/V2XBeaconSimulator.dir/src/TLVEncoder.cpp.obj
 V2XBeaconSimulator.exe: CMakeFiles/V2XBeaconSimulator.dir/src/UDPSender.cpp.obj
 V2XBeaconSimulator.exe: CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj
@@ -166,7 +183,7 @@ V2XBeaconSimulator.exe: CMakeFiles/V2XBeaconSimulator.dir/build.make
 V2XBeaconSimulator.exe: CMakeFiles/V2XBeaconSimulator.dir/linkLibs.rsp
 V2XBeaconSimulator.exe: CMakeFiles/V2XBeaconSimulator.dir/objects1.rsp
 V2XBeaconSimulator.exe: CMakeFiles/V2XBeaconSimulator.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\V2XBeaconSimulator\Build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking CXX executable V2XBeaconSimulator.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\V2XBEACONSIMULATOR\Build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Linking CXX executable V2XBeaconSimulator.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\V2XBeaconSimulator.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -178,6 +195,6 @@ CMakeFiles/V2XBeaconSimulator.dir/clean:
 .PHONY : CMakeFiles/V2XBeaconSimulator.dir/clean
 
 CMakeFiles/V2XBeaconSimulator.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" D:\V2XBeaconSimulator D:\V2XBeaconSimulator D:\V2XBeaconSimulator\Build D:\V2XBeaconSimulator\Build D:\V2XBeaconSimulator\Build\CMakeFiles\V2XBeaconSimulator.dir\DependInfo.cmake "--color=$(COLOR)" V2XBeaconSimulator
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" D:\V2XBeaconSimulator D:\V2XBeaconSimulator D:\V2XBEACONSIMULATOR\Build D:\V2XBEACONSIMULATOR\Build D:\V2XBEACONSIMULATOR\Build\CMakeFiles\V2XBeaconSimulator.dir\DependInfo.cmake "--color=$(COLOR)" V2XBeaconSimulator
 .PHONY : CMakeFiles/V2XBeaconSimulator.dir/depend
 

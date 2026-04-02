@@ -13,3 +13,4 @@ add_executable(V2XBeaconSimulator ${SOURCES})
 if(WIN32)
     target_link_libraries(V2XBeaconSimulator ws2_32)
 endif()
+

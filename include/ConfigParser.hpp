@@ -1,15 +1,14 @@
 #pragma once
 #include <string>
 #include <map>
-using namespace std;
+
 class ConfigParser {
 public:
-    bool load(const string& filename);
-
-    string getString(const string& key) const;
-    int getInt(const string& key) const;
-    double getDouble(const string& key) const;
+    bool load(const std::string& filename);
+    std::string getString(const std::string& key) const;
+    int getInt(const std::string& key) const;
+    double getDouble(const std::string& key) const;
 
 private:
-    map<string, string> kv;
+    std::map<std::string, std::string> kv;
 };

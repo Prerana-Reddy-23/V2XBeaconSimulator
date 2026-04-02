@@ -3,7 +3,7 @@
 
 # Relative path conversion top directories.
 set(CMAKE_RELATIVE_PATH_TOP_SOURCE "D:/V2XBeaconSimulator")
-set(CMAKE_RELATIVE_PATH_TOP_BINARY "D:/V2XBeaconSimulator/Build")
+set(CMAKE_RELATIVE_PATH_TOP_BINARY "D:/V2XBEACONSIMULATOR/Build")
 
 # Force unix paths in dependencies.
 set(CMAKE_FORCE_UNIX_PATHS 1)

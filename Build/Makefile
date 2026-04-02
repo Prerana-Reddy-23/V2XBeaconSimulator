@@ -59,7 +59,7 @@ EQUALS = =
 CMAKE_SOURCE_DIR = D:\V2XBeaconSimulator
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = D:\V2XBeaconSimulator\Build
+CMAKE_BINARY_DIR = D:\V2XBEACONSIMULATOR\Build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -86,9 +86,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start D:\V2XBeaconSimulator\Build\CMakeFiles D:\V2XBeaconSimulator\Build\\CMakeFiles\progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start D:\V2XBEACONSIMULATOR\Build\CMakeFiles D:\V2XBEACONSIMULATOR\Build\\CMakeFiles\progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start D:\V2XBeaconSimulator\Build\CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start D:\V2XBEACONSIMULATOR\Build\CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -175,6 +175,30 @@ src/ConfigParser.s: src/ConfigParser.cpp.s
 src/ConfigParser.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\V2XBeaconSimulator.dir\build.make CMakeFiles/V2XBeaconSimulator.dir/src/ConfigParser.cpp.s
 .PHONY : src/ConfigParser.cpp.s
+
+src/Logger.obj: src/Logger.cpp.obj
+.PHONY : src/Logger.obj
+
+# target to build an object file
+src/Logger.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\V2XBeaconSimulator.dir\build.make CMakeFiles/V2XBeaconSimulator.dir/src/Logger.cpp.obj
+.PHONY : src/Logger.cpp.obj
+
+src/Logger.i: src/Logger.cpp.i
+.PHONY : src/Logger.i
+
+# target to preprocess a source file
+src/Logger.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\V2XBeaconSimulator.dir\build.make CMakeFiles/V2XBeaconSimulator.dir/src/Logger.cpp.i
+.PHONY : src/Logger.cpp.i
+
+src/Logger.s: src/Logger.cpp.s
+.PHONY : src/Logger.s
+
+# target to generate assembly for a file
+src/Logger.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\V2XBeaconSimulator.dir\build.make CMakeFiles/V2XBeaconSimulator.dir/src/Logger.cpp.s
+.PHONY : src/Logger.cpp.s
 
 src/TLVEncoder.obj: src/TLVEncoder.cpp.obj
 .PHONY : src/TLVEncoder.obj
@@ -263,6 +287,9 @@ help:
 	@echo ... src/ConfigParser.obj
 	@echo ... src/ConfigParser.i
 	@echo ... src/ConfigParser.s
+	@echo ... src/Logger.obj
+	@echo ... src/Logger.i
+	@echo ... src/Logger.s
 	@echo ... src/TLVEncoder.obj
 	@echo ... src/TLVEncoder.i
 	@echo ... src/TLVEncoder.s

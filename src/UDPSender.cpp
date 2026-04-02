@@ -18,7 +18,7 @@ UDPSender::UDPSender(const std::string& ip, int p)
         return;
     }
 
-    socketHandle = reinterpret_cast<void*>(sock);
+    socketHandle = reinterpret_cast<void*>(sock);    
 }
 
 UDPSender::~UDPSender() {
@@ -33,7 +33,8 @@ bool UDPSender::send(const std::vector<uint8_t>& data) {
     sockaddr_in addr{};
     addr.sin_family = AF_INET;
     addr.sin_port = htons(port);
-    inet_pton(AF_INET, multicastIp.c_str(), &addr.sin_addr);
+    inet_pton(AF_INET, multicastIp.c_str(), &addr.sin_addr);   
+    
 
     int result = sendto(
         sock,

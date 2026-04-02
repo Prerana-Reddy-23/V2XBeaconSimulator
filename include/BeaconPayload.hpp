@@ -6,7 +6,7 @@
 
 class BeaconPayload {
 public:
-    BeaconPayload(double lat, double lon, double speed);
+    BeaconPayload(double lat, double lon, double speed); 
 
     void updateTimestamp();
     std::vector<uint8_t> encode() const;
@@ -15,7 +15,7 @@ private:
     double latitude;
     double longitude;
     double speedKmh;
-    uint32_t timestamp;
-};
+    uint32_t timestamp;        
+};  
 
-#endif
+#endif      

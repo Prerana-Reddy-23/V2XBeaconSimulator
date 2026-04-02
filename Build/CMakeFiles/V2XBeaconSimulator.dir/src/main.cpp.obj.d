@@ -149,6 +149,7 @@ CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj: \
  C:/msys64/ucrt64/include/c++/14.2.0/ctime \
  C:/msys64/ucrt64/include/c++/14.2.0/bits/parse_numbers.h \
  C:/msys64/ucrt64/include/c++/14.2.0/chrono \
+ C:/msys64/ucrt64/include/c++/14.2.0/csignal \
  D:/V2XBeaconSimulator/include/ConfigParser.hpp \
  C:/msys64/ucrt64/include/c++/14.2.0/map \
  C:/msys64/ucrt64/include/c++/14.2.0/bits/stl_tree.h \
@@ -163,4 +164,8 @@ CMakeFiles/V2XBeaconSimulator.dir/src/main.cpp.obj: \
  C:/msys64/ucrt64/include/c++/14.2.0/bits/stl_vector.h \
  C:/msys64/ucrt64/include/c++/14.2.0/bits/stl_bvector.h \
  C:/msys64/ucrt64/include/c++/14.2.0/bits/vector.tcc \
- D:/V2XBeaconSimulator/include/UDPSender.hpp
+ D:/V2XBeaconSimulator/include/UDPSender.hpp \
+ D:/V2XBeaconSimulator/include/Logger.hpp \
+ C:/msys64/ucrt64/include/c++/14.2.0/cstring \
+ C:/msys64/ucrt64/include/string.h \
+ C:/msys64/ucrt64/include/sec_api/string_s.h

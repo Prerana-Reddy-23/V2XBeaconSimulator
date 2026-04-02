@@ -1,7 +1,7 @@
 {
 	"InstallScripts" : 
 	[
-		"D:/V2XBeaconSimulator/Build/cmake_install.cmake"
+		"D:/V2XBEACONSIMULATOR/Build/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

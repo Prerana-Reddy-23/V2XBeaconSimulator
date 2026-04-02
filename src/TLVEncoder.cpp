@@ -15,4 +15,4 @@ void TLVEncoder::addField(uint8_t type, const void* data, uint16_t length) {
 
 std::vector<uint8_t> TLVEncoder::getBuffer() const {
     return buffer;
-}
+} 
